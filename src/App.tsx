@@ -1,5 +1,4 @@
 import TestimonialCard from './components/TestimonialCard'
-import './App.css'
 
 const user = {
             "name" : "Sarah Dole",
